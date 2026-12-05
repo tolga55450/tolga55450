@@ -2,7 +2,7 @@
 
 Game developer and co-founder of **[CopeGames](https://copegames.itch.io)**, a small studio in Türkiye. We take a game from idea to playable build in **1–3 weeks** using an AI-assisted pipeline (Claude agents on AWS + Godot), at **under $100 of AI and cloud cost per game**.
 
-### 🎮 Games (Oct–Nov 2026): [copegames.itch.io](https://copegames.itch.io)
+### 🎮 Games: [copegames.itch.io](https://copegames.itch.io)
 
 | Game | Genre | Highlights |
 |---|---|---|
@@ -10,7 +10,6 @@ Game developer and co-founder of **[CopeGames](https://copegames.itch.io)**, a s
 | **Swoop Loop** | Loop-drawing puzzle | 210 levels · EN/TR |
 | **Choco Fit** | Fitting puzzle | 200 levels |
 | **Karantina Kulesi** | Pixel-art extraction shooter | AI-assisted pixel-art pipeline |
-| **Mining Horror** *(WIP)* | First-person horror | In development |
 
 Earlier: racing, 2D beat 'em up and 2.5D arcade prototypes in **Unity / C#**.
 
