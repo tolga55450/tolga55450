@@ -1,6 +1,6 @@
 ## Hi, I'm Tolga 👋
 
-Game developer and co-founder of **[CopeGames](https://copegames.itch.io)**, a small studio in Türkiye. We take a game from idea to playable build in **1–3 weeks** using an AI-assisted pipeline (Claude agents on AWS + Godot), at **under $100 of AI and cloud cost per game**.
+Independent game developer in İstanbul. I publish my games as **[CopeGames](https://copegames.itch.io)**. I take a game from idea to playable build in **1–3 weeks** using an AI-assisted pipeline (Claude agents on AWS + Godot), at **under $100 of AI and cloud cost per game**.
 
 ### 🎮 Games: [copegames.itch.io](https://copegames.itch.io)
 
