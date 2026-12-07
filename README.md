@@ -24,4 +24,4 @@ Big Bang Startup Challenge 2023: top 10 of 12,000 startups.
 
 > Most of the studio's source code is private. Recruiters and teams can request a code walkthrough or repository access.
 
-📫 [LinkedIn](https://www.linkedin.com/in/tolga-unal-cope/) · tolga@basecope.com
+📫 [LinkedIn](https://www.linkedin.com/in/tolga-unal-cope/) · tolga55450@gmail.com
